@@ -25,7 +25,7 @@ create table grades (
 
 create table grade_log (
 	log_id int primary key auto_increment ,
-    student_id varchar(5) primary key ,
+    student_id varchar(5) ,
     foreign key (student_id) references students(student_id),
     old_score decimal(4,2),
     new_score decimal(4,2),
